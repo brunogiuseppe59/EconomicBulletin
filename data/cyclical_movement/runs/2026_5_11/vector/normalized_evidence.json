@@ -1,0 +1,797 @@
+{
+  "chapter_id": "cyclical_movement",
+  "created_at": "2026-05-13T07:46:50.089512+00:00",
+  "source_created_at": "2026-05-13T07:46:49.978572+00:00",
+  "quarter": "2026Q2",
+  "target_geography": "Italy",
+  "retrieval_mode": "vector",
+  "source_artifacts": {
+    "manifest": "chapters/cyclical_movement/config/source_manifest.json",
+    "output": "data/cyclical_movement/runs/2026_5_11/vector/current_evidence.json"
+  },
+  "normalization": {
+    "script": "normalize_evidence.py",
+    "include_raw": false,
+    "min_text_chars": 80,
+    "max_text_chars": 3500,
+    "schema_version": "normalized_evidence_v2"
+  },
+  "summary": {
+    "input_item_count": 17,
+    "normalized_item_count": 17,
+    "usable_item_count": 16,
+    "retrieval_counts": {
+      "vector": 17
+    },
+    "backend_counts": {
+      "manifest_source": 17
+    },
+    "component_counts": {
+      "vector": 17
+    },
+    "status_counts": {
+      "ok": 16,
+      "error": 1
+    },
+    "quality_flag_counts": {
+      "collection_status:error": 1,
+      "empty_text": 1
+    }
+  },
+  "items": [
+    {
+      "evidence_id": "E0001",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "headline_activity",
+      "topic": "cyclical_position",
+      "measure": "GDP_growth_commentary",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT quarterly national accounts commentary",
+      "claim": "Quarterly national accounts commentary for Italy.",
+      "text": "Sulla base delle maggiori informazioni disponibili sul quarto trimestre dell’anno, la stima dei conti economici trimestrali conferma le variazioni congiunturali e tendenziali del Pil rilasciate in occasione della stima preliminare di fine gennaio, così come la crescita acquisita per il 2026 (+0,3%). Dal lato dell’offerta, l’aumento congiunturale del Pil risulta principalmente riconducibile alla dinamica positiva del comparto industriale (+0,8%), mentre agricoltura e servizi registrano incrementi più contenuti (+0,2% e +0,1% rispettivamente). Dal lato della domanda, si registra una maggiore vivacità della spesa per investimenti fissi lordi rispetto ai consumi finali. Il contributo della domanda estera netta è negativo, risultato di un calo delle esportazioni e di un aumento delle importazioni. Con riferimento al mercato del lavoro, sono risultate stabili le ore lavorate e le unità di lavoro, mentre i redditi da lavoro dipendente pro-capite sono cresciuti dello 0,5%.",
+      "text_char_count": 979,
+      "source_ref": {
+        "source_id": "cyc_01",
+        "source_name": "ISTAT quarterly national accounts commentary",
+        "url": "https://www.istat.it/comunicato-stampa/conti-economici-trimestrali-iv-trimestre-2025/",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Primary p1 source for Italy's current cyclical position."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "external_context",
+      "topic": "external_context",
+      "measure": "GDP_growth_commentary",
+      "geography": "Euro area",
+      "reliability": "high",
+      "title": "Eurostat GDP euro area release",
+      "claim": "Quarterly GDP commentary for the euro area.",
+      "text": "Subscribe to receive the latest Eurostat Euro indicators releases\n\nRate this page\nSelect the number of stars that correspond to your rating",
+      "text_char_count": 139,
+      "source_ref": {
+        "source_id": "cyc_02",
+        "source_name": "Eurostat GDP euro area release",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-06032026-ap",
+        "content_type": "text/html;charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Context source for p1 and p3."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "industry",
+      "topic": "industry",
+      "measure": "industrial_production",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT industrial production release",
+      "claim": "Recent developments in industrial production.",
+      "text": "A gennaio la produzione industriale destagionalizzata diminuisce rispetto a dicembre. Il calo è diffuso ai principali raggruppamenti di industrie, con esclusione dell’energia. Risulta invece positivo l’andamento congiunturale complessivo nella media degli ultimi tre mesi. Anche in termini tendenziali la produzione, al netto degli effetti di calendario, è in flessione. Ad esclusione dell’energia, unico comparto in aumento, tutti i principali settori di attività diminuiscono su base annua.",
+      "text_char_count": 492,
+      "source_ref": {
+        "source_id": "cyc_03",
+        "source_name": "ISTAT industrial production release",
+        "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-gennaio-2026/",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Primary p2 source for industrial-side cyclical signals."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "demand",
+      "topic": "consumption",
+      "measure": "retail_sales",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT retail sales release",
+      "claim": "Recent developments in retail sales as a proxy for household consumption.",
+      "text": "Il 2026 si apre con un aumento congiunturale delle vendite al dettaglio, sia su base mensile sia su base trimestrale, esteso a entrambi i settori merceologici, ma più marcato per il comparto alimentare.\n\nAnche rispetto a gennaio dello scorso anno si osserva una dinamica positiva, sia in valore sia in volume, con incrementi più ampi per le vendite dei beni alimentari rispetto a quelli non alimentari.",
+      "text_char_count": 402,
+      "source_ref": {
+        "source_id": "cyc_04",
+        "source_name": "ISTAT retail sales release",
+        "url": "https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-gennaio-2026/",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Primary p2 source for domestic demand / consumption."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "confidence",
+      "topic": "business_confidence",
+      "measure": "business_confidence",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT business confidence release",
+      "claim": "Business confidence by sector.",
+      "text": "A marzo 2026, l’indicatore di fiducia delle imprese subisce una riduzione marginale sintetizzando opinioni complessivamente positive nel comparto dell’industria e dei servizi di mercato e un diffuso peggioramento delle valutazioni degli imprenditori che operano nel commercio al dettaglio.",
+      "text_char_count": 289,
+      "source_ref": {
+        "source_id": "cyc_05",
+        "source_name": "ISTAT business confidence release",
+        "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-marzo-2026/",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Useful for p2 and p3."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "confidence",
+      "topic": "consumer_confidence",
+      "measure": "consumer_confidence",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT consumer confidence release",
+      "claim": "Consumer confidence and household sentiment.",
+      "text": "A marzo 2026, l’indicatore di fiducia delle imprese subisce una riduzione marginale sintetizzando opinioni complessivamente positive nel comparto dell’industria e dei servizi di mercato e un diffuso peggioramento delle valutazioni degli imprenditori che operano nel commercio al dettaglio.\n\nL’indice di fiducia dei consumatori subisce un marcato calo dovuto ad un peggioramento di tutte le componenti dell’indice, ad eccezione della variabile sull’opportunità di risparmiare nella fase attuale.\n\nSi segnala che le componenti che registrano il peggioramento più accentuato sono i giudizi e soprattutto le attese sulla situazione economica generale.",
+      "text_char_count": 647,
+      "source_ref": {
+        "source_id": "cyc_06",
+        "source_name": "ISTAT consumer confidence release",
+        "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-marzo-2026/",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Useful for p2 and p3."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "external_context",
+      "topic": "external_context",
+      "measure": "economic_sentiment",
+      "geography": "Euro area",
+      "reliability": "high",
+      "title": "European Commission business and consumer surveys",
+      "claim": "Euro-area sentiment and confidence context.",
+      "text": "Economy and Finance\nThis site is managed by:\nDirectorate-General for Economic and Financial Affairs\nSubscribe to ECFIN E-news\nSubscribe to ECFIN New Publication\nBluesky\nFacebook\nLinkedIn\nX",
+      "text_char_count": 188,
+      "source_ref": {
+        "source_id": "cyc_07",
+        "source_name": "European Commission business and consumer surveys",
+        "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Primary p3 external-context / sentiment source."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "external_context",
+      "topic": "external_context",
+      "measure": "industrial_production",
+      "geography": "Euro area",
+      "reliability": "high",
+      "title": "Eurostat industrial production euro area release",
+      "claim": "Euro-area industrial production context.",
+      "text": "Subscribe to receive the latest Eurostat Euro indicators releases\n\nRate this page\nSelect the number of stars that correspond to your rating",
+      "text_char_count": 139,
+      "source_ref": {
+        "source_id": "cyc_08",
+        "source_name": "Eurostat industrial production euro area release",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-13032026-ap",
+        "content_type": "text/html;charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Optional external cross-check for p3."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "external_context",
+      "topic": "external_context",
+      "measure": "retail_trade",
+      "geography": "Euro area",
+      "reliability": "high",
+      "title": "Eurostat retail trade euro area release",
+      "claim": "Euro-area retail trade context.",
+      "text": "Subscribe to receive the latest Eurostat Euro indicators releases\n\nRate this page\nSelect the number of stars that correspond to your rating",
+      "text_char_count": 139,
+      "source_ref": {
+        "source_id": "cyc_09",
+        "source_name": "Eurostat retail trade euro area release",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-05032026-ap",
+        "content_type": "text/html;charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Optional external cross-check for p3."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "forecast_context",
+      "topic": "growth_forecast",
+      "measure": "GDP_growth_forecast",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "Italy growth forecast",
+      "claim": "Institutional forecast for Italy's general growth outlook.",
+      "text": "In 2026, private consumption is expected to pick up on the back of rising real disposable incomes. Investment, still propped up by the RRF, is set to continue growing, mainly thanks to construction activity. Net external trade is still forecast to slightly weigh on GDP growth, as exports recover less than imports, which are pulled by strong domestic demand. In 2027, household consumption is set to become the main growth driver, as investment slows down following the end of the RRF. An expected moderation in imports is projected to neutralise the net exports’ contribution to GDP growth. Overall, GDP is forecast to rise by 0.8% in both 2026 and 2027.\n\nLabour productivity is set to continue declining this year, as employment is projected to rise by 1% after seeing cumulative growth of 3.5% in 2023-24. With labour demand forecast to slow, productivity is expected to start recovering in 2026-27, benefitting from recent investments. The unemployment rate is forecast to decrease steadily to 5.9% in 2027. Wages are still expected to grow robustly this year and moderate thereafter, as the renewal of collective contracts reflects more recent price developments.",
+      "text_char_count": 1169,
+      "source_ref": {
+        "source_id": "cyc_10",
+        "source_name": "Italy growth forecast",
+        "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages/italy/economic-forecast-italy_en",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Added specifically so p1 can include a cautious statement about Italy's general growth forecast."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "forecast_context",
+      "topic": "forecast_context",
+      "measure": "macroeconomic_projection",
+      "geography": "Euro area",
+      "reliability": "high",
+      "title": "ECB macroeconomic projections",
+      "claim": "ECB macroeconomic projections providing high-reliability forecast context for Italy's cyclical assessment.",
+      "text": "Macroeconomic projections aim to predict and understand the future state of the economy on a broad scale. They\ninclude information related to economic growth, inflation, wages, unemployment and trade.\n\nEurosystem and ECB staff produce macroeconomic projections that cover the outlook for the euro area and the wider\nglobal economy. These contribute to the ECB Governing Council’s assessment of economic developments and risks to\nprice stability.",
+      "text_char_count": 445,
+      "source_ref": {
+        "source_id": "cyc_11",
+        "source_name": "ECB macroeconomic projections",
+        "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Added as an additional high-reliability institutional forecast-context source.",
+        "Useful for p1 and p3 as euro-area macro forecast context."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "consumption",
+      "topic": "domestic_demand",
+      "measure": "retail_trade_consumption_proxy",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT retail trade release",
+      "claim": "Retail trade indicators provide evidence on household consumption conditions in Italy.",
+      "text": "",
+      "text_char_count": 0,
+      "source_ref": {
+        "source_id": "cyc_12",
+        "source_name": "ISTAT retail trade release",
+        "url": "https://www.istat.it/it/archivio/vendite+al+dettaglio",
+        "content_type": "",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "error",
+      "notes": [
+        "Consumption source for p2 domestic demand paragraph."
+      ],
+      "quality_flags": [
+        "collection_status:error",
+        "empty_text"
+      ],
+      "metadata": {
+        "lang": "en",
+        "parser": "error",
+        "retrieval_mode": "vector",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "confidence",
+      "topic": "domestic_demand",
+      "measure": "consumer_confidence",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT consumer confidence release",
+      "claim": "Consumer confidence provides a short-term signal on household sentiment and spending conditions.",
+      "text": "A marzo 2026, l’indicatore di fiducia dei consumatori cala da 97,4 a 92,6 mentre l’indicatore composito del clima di fiducia delle imprese subisce una riduzione marginale (da 97,4 a 97,3).\n\nTra i consumatori, si evidenzia un diffuso peggioramento delle opinioni, soprattutto di quelle sulla situazione economica del Paese: il clima economico cade da 99,1 a 88,1, il clima futuro scende da 93,1 a 85,3, quello personale cala da 96,8 a 94,2 e il clima corrente diminuisce da 100,7 a 98,0.\n\nCon riferimento alle imprese, l’indice di fiducia aumenta in tutti i comparti indagati ad eccezione del commercio al dettaglio: nella manifattura e nelle costruzioni il clima sale, rispettivamente, da 88,5 a 88,8 e da 103,1 a 103,6, nei servizi di mercato aumenta da 102,1 a 102,7 e nel commercio al dettaglio cala da 104,9 a 100,6.",
+      "text_char_count": 820,
+      "source_ref": {
+        "source_id": "cyc_13",
+        "source_name": "ISTAT consumer confidence release",
+        "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-marzo-2026/",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Useful for linking demand conditions with confidence and expectations."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "confidence",
+      "topic": "domestic_demand",
+      "measure": "business_confidence",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT business confidence release",
+      "claim": "Business confidence provides evidence on firms' short-term assessment of economic conditions.",
+      "text": "Con riferimento alle imprese, l’indice di fiducia aumenta in tutti i comparti indagati ad eccezione del commercio al dettaglio: nella manifattura e nelle costruzioni il clima sale, rispettivamente, da 88,5 a 88,8 e da 103,1 a 103,6, nei servizi di mercato aumenta da 102,1 a 102,7 e nel commercio al dettaglio cala da 104,9 a 100,6.\n\nQuanto alle componenti degli indici di fiducia, nell’industria manifatturiera gli imprenditori giudicano in miglioramento l’andamento del livello degli ordini ma si attendono una diminuzione del livello della produzione; le scorte di prodotti finiti sono giudicate in diminuzione. Nelle costruzioni tutte le componenti sono in miglioramento.",
+      "text_char_count": 675,
+      "source_ref": {
+        "source_id": "cyc_14",
+        "source_name": "ISTAT business confidence release",
+        "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-marzo-2026/",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Useful for investment and production expectations."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "industrial_production",
+      "topic": "production_and_sectors",
+      "measure": "industrial_production",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "ISTAT industrial production release",
+      "claim": "Industrial production provides evidence on the manufacturing and industrial component of cyclical activity.",
+      "text": "A gennaio la produzione industriale destagionalizzata diminuisce rispetto a dicembre. Il calo è diffuso ai principali raggruppamenti di industrie, con esclusione dell’energia. Risulta invece positivo l’andamento congiunturale complessivo nella media degli ultimi tre mesi. Anche in termini tendenziali la produzione, al netto degli effetti di calendario, è in flessione. Ad esclusione dell’energia, unico comparto in aumento, tutti i principali settori di attività diminuiscono su base annua.",
+      "text_char_count": 492,
+      "source_ref": {
+        "source_id": "cyc_15",
+        "source_name": "ISTAT industrial production release",
+        "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-gennaio-2026/",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Core source for the production and sectoral activity block."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "industrial_production",
+      "topic": "production_and_sectors",
+      "measure": "industrial_production_euro_area",
+      "geography": "Euro area",
+      "reliability": "high",
+      "title": "Eurostat industrial production statistics",
+      "claim": "Eurostat industrial production statistics provide euro-area comparison for sectoral activity.",
+      "text": "Categories : Industry, trade, and services\nManufactured goods (Prodcom)\nIndustrial production\nIndustry and construction\nIndustry\nManufacturing\nStatistical article\nProduction statistics",
+      "text_char_count": 184,
+      "source_ref": {
+        "source_id": "cyc_16",
+        "source_name": "Eurostat industrial production statistics",
+        "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Industrial_production_statistics",
+        "content_type": "text/html; charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Use as euro-area comparison, not as Italy-specific evidence."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "chapter_id": "cyclical_movement",
+      "quarter": "2026Q2",
+      "target_geography": "Italy",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "hybrid_component": null,
+      "source_type": "generic_html",
+      "category": "production_and_sectors",
+      "topic": "production_and_sectors",
+      "measure": "sectoral_activity_commentary",
+      "geography": "Italy",
+      "reliability": "high",
+      "title": "Bank of Italy Economic Bulletin sectoral narrative",
+      "claim": "The Bank of Italy Economic Bulletin provides narrative evidence on sectoral developments in Italy.",
+      "text": "Qui è possibile accedere ai servizi offerti dalla Banca d'Italia ai cittadini. In ciascuna sezione sono disponibili le informazioni di riferimento ed eventuali moduli.\n\nVai alla piattaforma dei Servizi on line (si apre in una nuova finestra)",
+      "text_char_count": 241,
+      "source_ref": {
+        "source_id": "cyc_17",
+        "source_name": "Bank of Italy Economic Bulletin sectoral narrative",
+        "url": "https://www.bancaditalia.it/pubblicazioni/bollettino-economico/",
+        "content_type": "text/html;charset=UTF-8",
+        "document_id": "",
+        "chunk_id": "",
+        "file_name": "",
+        "page_start": "",
+        "page_end": "",
+        "chunk_index": ""
+      },
+      "graph_ref": null,
+      "supporting_chunks": [],
+      "collection_status": "ok",
+      "notes": [
+        "Primary narrative source for Italy's sectoral cycle."
+      ],
+      "quality_flags": [],
+      "metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      }
+    }
+  ]
+}

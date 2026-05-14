@@ -1,0 +1,14 @@
+paragraph_index,is_heading,word_count,status,evidence_ids,invalid_evidence_ids,evidence_ids_not_in_plan,notes,text_preview
+1,True,2,heading,,,,Markdown heading; citation not required.,# Cyclical Movement
+2,True,3,heading,,,,Markdown heading; citation not required.,## Overall Cyclical Picture
+3,False,62,pass,E0022; E0029,,,Paragraph has valid planned evidence markers.,"The Italian economy has exhibited a pattern of moderate growth in recent periods. Specifically, during the first quarter of 2025, GDP in Italy continued to expand moderately [E0022]. This trajectory of activity is furth…"
+4,False,76,pass,E0004; E0008; E0004; E0008; E0001,,,Paragraph has valid planned evidence markers.,"Regarding the broader cyclical outlook, the €-coin indicator, developed by the Bank of Italy, continues to suggest a modest expansion of activity for the autumn months [E0004, E0008]. This indicator serves as a key sign…"
+5,False,37,pass,E0013,,,Paragraph has valid planned evidence markers.,"However, the growth outlook is subject to specific headwinds. It is estimated that the introduction of tariffs will subtract approximately 0.5 percentage points from overall GDP growth over the three-year period spannin…"
+6,False,1,warning,,,,Non-heading paragraph has no evidence marker.,[transition]
+7,True,5,heading,,,,Markdown heading; citation not required.,"## Domestic Demand, Consumption, and Investment"
+8,False,30,pass,E0010,,,Paragraph has valid planned evidence markers.,The dynamics of domestic demand have been influenced by evolving household behaviors and income conditions. Consumption dynamics have benefited from factors related to income and the propensity to save [E0010].
+9,False,34,pass,E0007,,,Paragraph has valid planned evidence markers.,"Despite these supporting factors, the pace of household spending has shown signs of moderation. According to estimates, the increase in household consumption observed during the autumn months attenuated toward the end o…"
+10,False,1,warning,,,,Non-heading paragraph has no evidence marker.,[transition]
+11,True,4,heading,,,,Markdown heading; citation not required.,## Production and Sectoral Activity
+12,False,54,pass,E0020,,,Paragraph has valid planned evidence markers.,"Sectoral activity, as reflected in credit trends, shows diverging trajectories across different segments of the economy. There has been a notable shift in the trend of loans, which has returned to positive territory for…"
+13,False,62,pass,E0020; E0020,,,Paragraph has valid planned evidence markers.,"In other sectors, while loan dynamics remain negative, there has been a relative improvement. For companies operating in manufacturing, the trend became less negative, moving to -0.5 percent from a previous -2.7 percent…"

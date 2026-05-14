@@ -1,0 +1,298 @@
+{
+  "summary": {
+    "chapter_id": "cyclical_movement",
+    "retrieval_mode": "vector",
+    "draft_path": "data/cyclical_movement/runs/2026_5_11/vector/draft_section.md",
+    "evidence_path": "data/cyclical_movement/runs/2026_5_11/vector/normalized_evidence.json",
+    "plan_path": "data/cyclical_movement/runs/2026_5_11/vector/section_plan.json",
+    "draft_word_count": 497,
+    "paragraph_count": 19,
+    "non_heading_paragraph_count": 19,
+    "uncited_non_heading_paragraph_count": 10,
+    "available_evidence_items": 17,
+    "planned_evidence_items": 14,
+    "used_evidence_items": 12,
+    "marker_occurrences": 14,
+    "valid_marker_occurrences": 14,
+    "invalid_marker_occurrences": 0,
+    "invalid_evidence_ids": 0,
+    "evidence_ids_not_in_plan": 1,
+    "available_evidence_coverage_ratio": 0.7059,
+    "planned_evidence_coverage_ratio": 0.7857,
+    "paragraph_citation_coverage_ratio": 0.4737,
+    "traceability_score": 81.0,
+    "structure_score": 80.0,
+    "overall_status": "warning"
+  },
+  "planned_evidence_ids": [
+    "E0001",
+    "E0002",
+    "E0003",
+    "E0004",
+    "E0006",
+    "E0007",
+    "E0009",
+    "E0010",
+    "E0011",
+    "E0013",
+    "E0014",
+    "E0015",
+    "E0016",
+    "E0017"
+  ],
+  "used_valid_evidence_ids": [
+    "E0001",
+    "E0002",
+    "E0004",
+    "E0005",
+    "E0007",
+    "E0009",
+    "E0010",
+    "E0011",
+    "E0013",
+    "E0014",
+    "E0015",
+    "E0017"
+  ],
+  "unused_planned_evidence_ids": [
+    "E0003",
+    "E0006",
+    "E0016"
+  ],
+  "paragraph_checks": [
+    {
+      "paragraph_index": 1,
+      "is_heading": false,
+      "word_count": 5,
+      "text_preview": "**Cyclical Movement in Italy: 2026Q2** =====================================",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 2,
+      "is_heading": false,
+      "word_count": 3,
+      "text_preview": "**Overall Cyclical Picture** -----------------------------",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 3,
+      "is_heading": false,
+      "word_count": 67,
+      "text_preview": "The cyclical movement in Italy during 2026Q2 is characterized by a moderate growth rate, with the economy expanding by 0.3% compared to the same period last year. This growth is mainly driven by the industrial sector, w…",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 4,
+      "is_heading": false,
+      "word_count": 48,
+      "text_preview": "According to the ISTAT quarterly national accounts commentary [E0001], the increase in industrial production is mainly due to the positive dynamics of the manufacturing sector. On the other hand, the contribution of dom…",
+      "evidence_ids": [
+        "E0001"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 5,
+      "is_heading": false,
+      "word_count": 49,
+      "text_preview": "The institutional forecast for Italy's general growth outlook [E0010] suggests that private consumption will pick up on the back of rising real disposable incomes, while investment will continue to grow, mainly thanks t…",
+      "evidence_ids": [
+        "E0010"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 6,
+      "is_heading": false,
+      "word_count": 5,
+      "text_preview": "**Domestic Demand, Consumption and Investment** ---------------------------------------------",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 7,
+      "is_heading": false,
+      "word_count": 38,
+      "text_preview": "Household consumption and investment are key drivers of domestic demand in Italy. According to the ISTAT retail sales release [E0004], retail sales have increased in 2026Q2, with a positive trend observed in both the fo…",
+      "evidence_ids": [
+        "E0004"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 8,
+      "is_heading": false,
+      "word_count": 51,
+      "text_preview": "However, consumer confidence has declined in March 2026, with all components of the index showing a negative trend [E0013]. This decline is mainly due to a worsening of opinions on the economic situation in Italy. On th…",
+      "evidence_ids": [
+        "E0013",
+        "E0014"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 9,
+      "is_heading": false,
+      "word_count": 4,
+      "text_preview": "**Production and Sectoral Activity** -----------------------------------",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 10,
+      "is_heading": false,
+      "word_count": 39,
+      "text_preview": "Industrial production has decreased in January 2026, with a decline observed in all sectors except for energy [E0005]. However, the trend is positive in the medium term, with a slight increase in production observed in …",
+      "evidence_ids": [
+        "E0005"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [
+        "E0005"
+      ],
+      "status": "warning",
+      "notes": "Paragraph cites valid evidence IDs that were not selected in the plan."
+    },
+    {
+      "paragraph_index": 11,
+      "is_heading": false,
+      "word_count": 33,
+      "text_preview": "The ISTAT industrial production release [E0015] also shows that the decline in production is mainly due to a decrease in manufacturing and construction. On the other hand, the services sector has experienced growth.",
+      "evidence_ids": [
+        "E0015"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 12,
+      "is_heading": false,
+      "word_count": 5,
+      "text_preview": "**External Context and Trade Links** -----------------------------------",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 13,
+      "is_heading": false,
+      "word_count": 32,
+      "text_preview": "The euro-area retail trade context is characterized by a slight increase in retail sales in 2026Q2 [E0009]. However, the trend is still negative, with a decline observed in the last three months.",
+      "evidence_ids": [
+        "E0009"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 14,
+      "is_heading": false,
+      "word_count": 4,
+      "text_preview": "**Risks and Near-term Outlook** ------------------------------",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 15,
+      "is_heading": false,
+      "word_count": 44,
+      "text_preview": "The ECB macroeconomic projections [E0011] suggest that the euro-area economy will experience a moderate growth rate in 2026, with a slight increase in inflation. However, there are risks to this outlook, including a pot…",
+      "evidence_ids": [
+        "E0011"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 16,
+      "is_heading": false,
+      "word_count": 48,
+      "text_preview": "In conclusion, the cyclical movement in Italy during 2026Q2 is characterized by a moderate growth rate, driven mainly by the industrial sector. However, domestic demand is still negative, and there are risks to the outl…",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 17,
+      "is_heading": false,
+      "word_count": 1,
+      "text_preview": "**Evidence** ------------",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 18,
+      "is_heading": false,
+      "word_count": 5,
+      "text_preview": "[E0001, E0010, E0017, E0002, E0007]",
+      "evidence_ids": [
+        "E0001",
+        "E0010",
+        "E0017",
+        "E0002",
+        "E0007"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 19,
+      "is_heading": false,
+      "word_count": 16,
+      "text_preview": "Note: The evidence IDs used in this chapter are marked at the end of each paragraph.",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "chapter_id": "cyclical_movement",
+  "created_at": "2026-05-13T07:46:49.978572+00:00",
+  "quarter": "2026Q2",
+  "target_geography": "Italy",
+  "retrieval_mode": "vector",
+  "source_artifacts": {
+    "manifest": "chapters/cyclical_movement/config/source_manifest.json",
+    "output": "data/cyclical_movement/runs/2026_5_11/vector/current_evidence.json"
+  },
+  "summary": {
+    "source_count": 17,
+    "ok_count": 16,
+    "error_count": 1,
+    "empty_count": 0,
+    "not_implemented_count": 0,
+    "backend_counts": {
+      "manifest_source": 17
+    },
+    "component_counts": {
+      "vector": 17
+    }
+  },
+  "items": [
+    {
+      "source_id": "cyc_01",
+      "source_name": "ISTAT quarterly national accounts commentary",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/comunicato-stampa/conti-economici-trimestrali-iv-trimestre-2025/",
+      "topic": "cyclical_position",
+      "geography": "Italy",
+      "measure": "GDP_growth_commentary",
+      "category": "headline_activity",
+      "reliability": "high",
+      "claim": "Quarterly national accounts commentary for Italy.",
+      "raw_excerpt": "Sulla base delle maggiori informazioni disponibili sul quarto trimestre dell’anno, la stima dei conti economici trimestrali conferma le variazioni congiunturali e tendenziali del Pil rilasciate in occasione della stima preliminare di fine gennaio, così come la crescita acquisita per il 2026 (+0,3%). Dal lato dell’offerta, l’aumento congiunturale del Pil risulta principalmente riconducibile alla dinamica positiva del comparto industriale (+0,8%), mentre agricoltura e servizi registrano incrementi più contenuti (+0,2% e +0,1% rispettivamente). Dal lato della domanda, si registra una maggiore vivacità della spesa per investimenti fissi lordi rispetto ai consumi finali. Il contributo della domanda estera netta è negativo, risultato di un calo delle esportazioni e di un aumento delle importazioni. Con riferimento al mercato del lavoro, sono risultate stabili le ore lavorate e le unità di lavoro, mentre i redditi da lavoro dipendente pro-capite sono cresciuti dello 0,5%.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Primary p1 source for Italy's current cyclical position."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_02",
+      "source_name": "Eurostat GDP euro area release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-06032026-ap",
+      "topic": "external_context",
+      "geography": "Euro area",
+      "measure": "GDP_growth_commentary",
+      "category": "external_context",
+      "reliability": "high",
+      "claim": "Quarterly GDP commentary for the euro area.",
+      "raw_excerpt": "Subscribe to receive the latest Eurostat Euro indicators releases\n\nRate this page \nSelect the number of stars that correspond to your rating",
+      "content_type": "text/html;charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Context source for p1 and p3."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_03",
+      "source_name": "ISTAT industrial production release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-gennaio-2026/",
+      "topic": "industry",
+      "geography": "Italy",
+      "measure": "industrial_production",
+      "category": "industry",
+      "reliability": "high",
+      "claim": "Recent developments in industrial production.",
+      "raw_excerpt": "A gennaio la produzione industriale destagionalizzata diminuisce rispetto a dicembre. Il calo è diffuso ai principali raggruppamenti di industrie, con esclusione dell’energia. Risulta invece positivo l’andamento congiunturale complessivo nella media degli ultimi tre mesi. Anche in termini tendenziali la produzione, al netto degli effetti di calendario, è in flessione. Ad esclusione dell’energia, unico comparto in aumento, tutti i principali settori di attività diminuiscono su base annua.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Primary p2 source for industrial-side cyclical signals."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_04",
+      "source_name": "ISTAT retail sales release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-gennaio-2026/",
+      "topic": "consumption",
+      "geography": "Italy",
+      "measure": "retail_sales",
+      "category": "demand",
+      "reliability": "high",
+      "claim": "Recent developments in retail sales as a proxy for household consumption.",
+      "raw_excerpt": "Il 2026 si apre con un aumento congiunturale delle vendite al dettaglio, sia su base mensile sia su base trimestrale, esteso a entrambi i settori merceologici, ma più marcato per il comparto alimentare.\n\nAnche rispetto a gennaio dello scorso anno si osserva una dinamica positiva, sia in valore sia in volume, con incrementi più ampi per le vendite dei beni alimentari rispetto a quelli non alimentari.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Primary p2 source for domestic demand / consumption."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_05",
+      "source_name": "ISTAT business confidence release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-marzo-2026/",
+      "topic": "business_confidence",
+      "geography": "Italy",
+      "measure": "business_confidence",
+      "category": "confidence",
+      "reliability": "high",
+      "claim": "Business confidence by sector.",
+      "raw_excerpt": "A marzo 2026, l’indicatore di fiducia delle imprese subisce una riduzione marginale sintetizzando opinioni complessivamente positive nel comparto dell’industria e dei servizi di mercato e un diffuso peggioramento delle valutazioni degli imprenditori che operano nel commercio al dettaglio.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Useful for p2 and p3."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_06",
+      "source_name": "ISTAT consumer confidence release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-marzo-2026/",
+      "topic": "consumer_confidence",
+      "geography": "Italy",
+      "measure": "consumer_confidence",
+      "category": "confidence",
+      "reliability": "high",
+      "claim": "Consumer confidence and household sentiment.",
+      "raw_excerpt": "A marzo 2026, l’indicatore di fiducia delle imprese subisce una riduzione marginale sintetizzando opinioni complessivamente positive nel comparto dell’industria e dei servizi di mercato e un diffuso peggioramento delle valutazioni degli imprenditori che operano nel commercio al dettaglio.\n\nL’indice di fiducia dei consumatori subisce un marcato calo dovuto ad un peggioramento di tutte le componenti dell’indice, ad eccezione della variabile sull’opportunità di risparmiare nella fase attuale.\n\nSi segnala che le componenti che registrano il peggioramento più accentuato sono i giudizi e soprattutto le attese sulla situazione economica generale.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Useful for p2 and p3."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_07",
+      "source_name": "European Commission business and consumer surveys",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en",
+      "topic": "external_context",
+      "geography": "Euro area",
+      "measure": "economic_sentiment",
+      "category": "external_context",
+      "reliability": "high",
+      "claim": "Euro-area sentiment and confidence context.",
+      "raw_excerpt": "Economy and Finance \nThis site is managed by:\nDirectorate-General for Economic and Financial Affairs\nSubscribe to ECFIN E-news \nSubscribe to ECFIN New Publication \nBluesky \nFacebook \nLinkedIn \nX",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Primary p3 external-context / sentiment source."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_08",
+      "source_name": "Eurostat industrial production euro area release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-13032026-ap",
+      "topic": "external_context",
+      "geography": "Euro area",
+      "measure": "industrial_production",
+      "category": "external_context",
+      "reliability": "high",
+      "claim": "Euro-area industrial production context.",
+      "raw_excerpt": "Subscribe to receive the latest Eurostat Euro indicators releases\n\nRate this page \nSelect the number of stars that correspond to your rating",
+      "content_type": "text/html;charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Optional external cross-check for p3."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_09",
+      "source_name": "Eurostat retail trade euro area release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-05032026-ap",
+      "topic": "external_context",
+      "geography": "Euro area",
+      "measure": "retail_trade",
+      "category": "external_context",
+      "reliability": "high",
+      "claim": "Euro-area retail trade context.",
+      "raw_excerpt": "Subscribe to receive the latest Eurostat Euro indicators releases\n\nRate this page \nSelect the number of stars that correspond to your rating",
+      "content_type": "text/html;charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Optional external cross-check for p3."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_10",
+      "source_name": "Italy growth forecast",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages/italy/economic-forecast-italy_en",
+      "topic": "growth_forecast",
+      "geography": "Italy",
+      "measure": "GDP_growth_forecast",
+      "category": "forecast_context",
+      "reliability": "high",
+      "claim": "Institutional forecast for Italy's general growth outlook.",
+      "raw_excerpt": "In 2026, private consumption is expected to pick up on the back of rising real disposable incomes. Investment, still propped up by the RRF, is set to continue growing, mainly thanks to construction activity. Net external trade is still forecast to slightly weigh on GDP growth, as exports recover less than imports, which are pulled by strong domestic demand. In 2027, household consumption is set to become the main growth driver, as investment slows down following the end of the RRF. An expected moderation in imports is projected to neutralise the net exports’ contribution to GDP growth. Overall, GDP is forecast to rise by 0.8% in both 2026 and 2027.\n\nLabour productivity is set to continue declining this year, as employment is projected to rise by 1% after seeing cumulative growth of 3.5% in 2023-24. With labour demand forecast to slow, productivity is expected to start recovering in 2026-27, benefitting from recent investments. The unemployment rate is forecast to decrease steadily to 5.9% in 2027. Wages are still expected to grow robustly this year and moderate thereafter, as the renewal of collective contracts reflects more recent price developments.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Added specifically so p1 can include a cautious statement about Italy's general growth forecast."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_11",
+      "source_name": "ECB macroeconomic projections",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html",
+      "topic": "forecast_context",
+      "geography": "Euro area",
+      "measure": "macroeconomic_projection",
+      "category": "forecast_context",
+      "reliability": "high",
+      "claim": "ECB macroeconomic projections providing high-reliability forecast context for Italy's cyclical assessment.",
+      "raw_excerpt": "Macroeconomic projections aim to predict and understand the future state of the economy on a broad scale. They\ninclude information related to economic growth, inflation, wages, unemployment and trade.\n\nEurosystem and ECB staff produce macroeconomic projections that cover the outlook for the euro area and the wider\nglobal economy. These contribute to the ECB Governing Council’s assessment of economic developments and risks to\nprice stability.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Added as an additional high-reliability institutional forecast-context source.",
+        "Useful for p1 and p3 as euro-area macro forecast context."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_12",
+      "source_name": "ISTAT retail trade release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/it/archivio/vendite+al+dettaglio",
+      "topic": "domestic_demand",
+      "geography": "Italy",
+      "measure": "retail_trade_consumption_proxy",
+      "category": "consumption",
+      "reliability": "high",
+      "claim": "Retail trade indicators provide evidence on household consumption conditions in Italy.",
+      "raw_excerpt": "",
+      "content_type": null,
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "error",
+        "retrieval_mode": "vector",
+        "error_type": "HTTPError",
+        "error": "HTTP Error 404: Not Found",
+        "http_status": 404
+      },
+      "notes": [
+        "Consumption source for p2 domestic demand paragraph."
+      ],
+      "collection_status": "error"
+    },
+    {
+      "source_id": "cyc_13",
+      "source_name": "ISTAT consumer confidence release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-marzo-2026/",
+      "topic": "domestic_demand",
+      "geography": "Italy",
+      "measure": "consumer_confidence",
+      "category": "confidence",
+      "reliability": "high",
+      "claim": "Consumer confidence provides a short-term signal on household sentiment and spending conditions.",
+      "raw_excerpt": "A marzo 2026, l’indicatore di fiducia dei consumatori cala da 97,4 a 92,6 mentre l’indicatore composito del clima di fiducia delle imprese subisce una riduzione marginale (da 97,4 a 97,3).\n\nTra i consumatori, si evidenzia un diffuso peggioramento delle opinioni, soprattutto di quelle sulla situazione economica del Paese: il clima economico cade da 99,1 a 88,1, il clima futuro scende da 93,1 a 85,3, quello personale cala da 96,8 a 94,2 e il clima corrente diminuisce da 100,7 a 98,0.\n\nCon riferimento alle imprese, l’indice di fiducia aumenta in tutti i comparti indagati ad eccezione del commercio al dettaglio: nella manifattura e nelle costruzioni il clima sale, rispettivamente, da 88,5 a 88,8 e da 103,1 a 103,6, nei servizi di mercato aumenta da 102,1 a 102,7 e nel commercio al dettaglio cala da 104,9 a 100,6.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Useful for linking demand conditions with confidence and expectations."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_14",
+      "source_name": "ISTAT business confidence release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-marzo-2026/",
+      "topic": "domestic_demand",
+      "geography": "Italy",
+      "measure": "business_confidence",
+      "category": "confidence",
+      "reliability": "high",
+      "claim": "Business confidence provides evidence on firms' short-term assessment of economic conditions.",
+      "raw_excerpt": "Con riferimento alle imprese, l’indice di fiducia aumenta in tutti i comparti indagati ad eccezione del commercio al dettaglio: nella manifattura e nelle costruzioni il clima sale, rispettivamente, da 88,5 a 88,8 e da 103,1 a 103,6, nei servizi di mercato aumenta da 102,1 a 102,7 e nel commercio al dettaglio cala da 104,9 a 100,6.\n\nQuanto alle componenti degli indici di fiducia, nell’industria manifatturiera gli imprenditori giudicano in miglioramento l’andamento del livello degli ordini ma si attendono una diminuzione del livello della produzione; le scorte di prodotti finiti sono giudicate in diminuzione. Nelle costruzioni tutte le componenti sono in miglioramento.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Useful for investment and production expectations."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_15",
+      "source_name": "ISTAT industrial production release",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-gennaio-2026/",
+      "topic": "production_and_sectors",
+      "geography": "Italy",
+      "measure": "industrial_production",
+      "category": "industrial_production",
+      "reliability": "high",
+      "claim": "Industrial production provides evidence on the manufacturing and industrial component of cyclical activity.",
+      "raw_excerpt": "A gennaio la produzione industriale destagionalizzata diminuisce rispetto a dicembre. Il calo è diffuso ai principali raggruppamenti di industrie, con esclusione dell’energia. Risulta invece positivo l’andamento congiunturale complessivo nella media degli ultimi tre mesi. Anche in termini tendenziali la produzione, al netto degli effetti di calendario, è in flessione. Ad esclusione dell’energia, unico comparto in aumento, tutti i principali settori di attività diminuiscono su base annua.",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Core source for the production and sectoral activity block."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_16",
+      "source_name": "Eurostat industrial production statistics",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Industrial_production_statistics",
+      "topic": "production_and_sectors",
+      "geography": "Euro area",
+      "measure": "industrial_production_euro_area",
+      "category": "industrial_production",
+      "reliability": "high",
+      "claim": "Eurostat industrial production statistics provide euro-area comparison for sectoral activity.",
+      "raw_excerpt": "Categories : Industry, trade, and services \nManufactured goods (Prodcom) \nIndustrial production \nIndustry and construction \nIndustry \nManufacturing \nStatistical article \nProduction statistics",
+      "content_type": "text/html; charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Use as euro-area comparison, not as Italy-specific evidence."
+      ],
+      "collection_status": "ok"
+    },
+    {
+      "source_id": "cyc_17",
+      "source_name": "Bank of Italy Economic Bulletin sectoral narrative",
+      "source_type": "generic_html",
+      "retrieval_mode": "vector",
+      "evidence_backend": "manifest_source",
+      "url": "https://www.bancaditalia.it/pubblicazioni/bollettino-economico/",
+      "topic": "production_and_sectors",
+      "geography": "Italy",
+      "measure": "sectoral_activity_commentary",
+      "category": "production_and_sectors",
+      "reliability": "high",
+      "claim": "The Bank of Italy Economic Bulletin provides narrative evidence on sectoral developments in Italy.",
+      "raw_excerpt": "Qui è possibile accedere ai servizi offerti dalla Banca d'Italia ai cittadini. In ciascuna sezione sono disponibili le informazioni di riferimento ed eventuali moduli.\n\nVai alla piattaforma dei Servizi on line (si apre in una nuova finestra)",
+      "content_type": "text/html;charset=UTF-8",
+      "extra_metadata": {
+        "lang": "en",
+        "parser": "generic_html",
+        "used_parser_hints": true,
+        "retrieval_mode": "vector"
+      },
+      "notes": [
+        "Primary narrative source for Italy's sectoral cycle."
+      ],
+      "collection_status": "ok"
+    }
+  ]
+}

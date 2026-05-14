@@ -1,0 +1,328 @@
+{
+  "schema_version": "retrieval_config.v1",
+  "chapter_id": "price_developments",
+  "chapter_name": "Price developments",
+  "created_at": "2026-05-14T12:54:47+00:00",
+  "retrieval": {
+    "themes": [
+      "inflation",
+      "consumer_prices",
+      "headline_inflation",
+      "price_developments",
+      "core_inflation",
+      "underlying_inflation",
+      "services_inflation",
+      "goods_prices",
+      "energy_prices",
+      "food_prices",
+      "volatile_components",
+      "wages_and_costs",
+      "producer_prices",
+      "inflation_expectations",
+      "margins",
+      "cost_pressures",
+      "forecast_context",
+      "inflation_forecasts",
+      "risks_and_outlook",
+      "monetary_policy_context"
+    ],
+    "keywords": [
+      "inflation",
+      "inflazione",
+      "consumer prices",
+      "prezzi al consumo",
+      "HICP",
+      "IPCA",
+      "NIC",
+      "annual inflation",
+      "monthly inflation",
+      "indice dei prezzi al consumo",
+      "core inflation",
+      "inflazione di fondo",
+      "underlying inflation",
+      "services inflation",
+      "inflazione dei servizi",
+      "services",
+      "servizi",
+      "goods",
+      "beni",
+      "non-energy industrial goods",
+      "beni industriali non energetici",
+      "energy prices",
+      "prezzi energetici",
+      "beni energetici",
+      "regulated energy",
+      "energia regolamentata",
+      "unregulated energy",
+      "energia non regolamentata",
+      "food prices",
+      "prezzi alimentari",
+      "beni alimentari",
+      "processed food",
+      "unprocessed food",
+      "volatile components",
+      "componenti volatili",
+      "wages",
+      "salari",
+      "contratti",
+      "contractual wages",
+      "labour costs",
+      "costo del lavoro",
+      "unit labour costs",
+      "producer prices",
+      "prezzi alla produzione",
+      "import prices",
+      "prezzi all'importazione",
+      "cost pressures",
+      "pressioni sui costi",
+      "margins",
+      "profit margins",
+      "inflation expectations",
+      "aspettative di inflazione",
+      "expectations",
+      "aspettative",
+      "forecast",
+      "forecasts",
+      "previsioni",
+      "inflation forecast",
+      "previsioni di inflazione",
+      "outlook",
+      "scenario",
+      "risks",
+      "rischi",
+      "inflation outlook",
+      "prospettive di inflazione",
+      "monetary policy",
+      "politica monetaria",
+      "disinflation",
+      "disinflazione"
+    ],
+    "relation_types": [],
+    "entities": [
+      "ISTAT",
+      "Eurostat",
+      "Bank of Italy",
+      "Banca d'Italia",
+      "ECB",
+      "BCE",
+      "European Commission",
+      "OECD",
+      "IMF"
+    ],
+    "geographies": [
+      "Italy",
+      "Italia",
+      "euro area",
+      "area dell'euro"
+    ],
+    "time_filters": []
+  },
+  "paragraph_blocks": {
+    "p1": {
+      "label": "Headline inflation",
+      "themes": [
+        "inflation",
+        "consumer_prices",
+        "headline_inflation",
+        "price_developments"
+      ],
+      "categories": [
+        "headline_inflation"
+      ],
+      "keywords": [
+        "inflation",
+        "inflazione",
+        "consumer prices",
+        "prezzi al consumo",
+        "HICP",
+        "IPCA",
+        "NIC",
+        "annual inflation",
+        "monthly inflation",
+        "indice dei prezzi al consumo"
+      ],
+      "entities": [
+        "ISTAT",
+        "Eurostat",
+        "Bank of Italy",
+        "Banca d'Italia"
+      ]
+    },
+    "p2": {
+      "label": "Core inflation, goods and services",
+      "themes": [
+        "core_inflation",
+        "underlying_inflation",
+        "services_inflation",
+        "goods_prices"
+      ],
+      "categories": [
+        "core_inflation"
+      ],
+      "keywords": [
+        "core inflation",
+        "inflazione di fondo",
+        "underlying inflation",
+        "services inflation",
+        "inflazione dei servizi",
+        "services",
+        "servizi",
+        "goods",
+        "beni",
+        "non-energy industrial goods",
+        "beni industriali non energetici"
+      ],
+      "entities": [
+        "ISTAT",
+        "Eurostat",
+        "ECB",
+        "BCE",
+        "Bank of Italy",
+        "Banca d'Italia"
+      ]
+    },
+    "p3": {
+      "label": "Energy, food and volatile components",
+      "themes": [
+        "energy_prices",
+        "food_prices",
+        "volatile_components"
+      ],
+      "categories": [
+        "energy_food_prices",
+        "energy_prices",
+        "food_prices"
+      ],
+      "keywords": [
+        "energy prices",
+        "prezzi energetici",
+        "beni energetici",
+        "regulated energy",
+        "energia regolamentata",
+        "unregulated energy",
+        "energia non regolamentata",
+        "food prices",
+        "prezzi alimentari",
+        "beni alimentari",
+        "processed food",
+        "unprocessed food",
+        "volatile components",
+        "componenti volatili"
+      ],
+      "entities": [
+        "ISTAT",
+        "Eurostat",
+        "ECB",
+        "BCE"
+      ]
+    },
+    "p4": {
+      "label": "Wages, costs, margins and inflation expectations",
+      "themes": [
+        "wages_and_costs",
+        "producer_prices",
+        "inflation_expectations",
+        "margins",
+        "cost_pressures"
+      ],
+      "categories": [
+        "wages_costs",
+        "producer_prices",
+        "inflation_expectations"
+      ],
+      "keywords": [
+        "wages",
+        "salari",
+        "contratti",
+        "contractual wages",
+        "labour costs",
+        "costo del lavoro",
+        "unit labour costs",
+        "producer prices",
+        "prezzi alla produzione",
+        "import prices",
+        "prezzi all'importazione",
+        "cost pressures",
+        "pressioni sui costi",
+        "margins",
+        "profit margins",
+        "inflation expectations",
+        "aspettative di inflazione",
+        "expectations",
+        "aspettative"
+      ],
+      "entities": [
+        "Bank of Italy",
+        "Banca d'Italia",
+        "ECB",
+        "BCE",
+        "European Commission",
+        "ISTAT"
+      ]
+    },
+    "p5": {
+      "label": "Inflation outlook, forecasts and risks",
+      "themes": [
+        "forecast_context",
+        "inflation_forecasts",
+        "risks_and_outlook",
+        "monetary_policy_context"
+      ],
+      "categories": [
+        "forecast_context",
+        "risks_and_outlook"
+      ],
+      "keywords": [
+        "forecast",
+        "forecasts",
+        "previsioni",
+        "inflation forecast",
+        "previsioni di inflazione",
+        "outlook",
+        "scenario",
+        "risks",
+        "rischi",
+        "inflation outlook",
+        "prospettive di inflazione",
+        "monetary policy",
+        "politica monetaria",
+        "disinflation",
+        "disinflazione"
+      ],
+      "entities": [
+        "Bank of Italy",
+        "Banca d'Italia",
+        "ECB",
+        "BCE",
+        "European Commission",
+        "OECD",
+        "IMF"
+      ]
+    }
+  },
+  "normalization": {
+    "preferred_categories": [
+      "headline_inflation",
+      "core_inflation",
+      "energy_food_prices",
+      "energy_prices",
+      "food_prices",
+      "wages_costs",
+      "producer_prices",
+      "inflation_expectations",
+      "forecast_context",
+      "risks_and_outlook"
+    ],
+    "required_fields": [
+      "source_id",
+      "source_name",
+      "source_type",
+      "text"
+    ]
+  },
+  "notes": [
+    "Generated by chapters/price_developments/build_retrieval_config.py.",
+    "Do not hand-edit retrieval_config.json directly; update this script and regenerate.",
+    "collect_evidence.py should consume this config generically and should not contain chapter-specific keyword lists."
+  ]
+}

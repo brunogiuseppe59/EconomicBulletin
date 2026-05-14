@@ -1,0 +1,340 @@
+{
+  "summary": {
+    "chapter_id": "cyclical_movement",
+    "retrieval_mode": "hybrid",
+    "draft_path": "data/cyclical_movement/runs/2026_5_11/hybrid/draft_section.md",
+    "evidence_path": "data/cyclical_movement/runs/2026_5_11/hybrid/normalized_evidence.json",
+    "plan_path": "data/cyclical_movement/runs/2026_5_11/hybrid/section_plan.json",
+    "draft_word_count": 889,
+    "paragraph_count": 20,
+    "non_heading_paragraph_count": 12,
+    "uncited_non_heading_paragraph_count": 1,
+    "available_evidence_items": 57,
+    "planned_evidence_items": 17,
+    "used_evidence_items": 14,
+    "marker_occurrences": 37,
+    "valid_marker_occurrences": 37,
+    "invalid_marker_occurrences": 0,
+    "invalid_evidence_ids": 0,
+    "evidence_ids_not_in_plan": 0,
+    "available_evidence_coverage_ratio": 0.2456,
+    "planned_evidence_coverage_ratio": 0.8235,
+    "paragraph_citation_coverage_ratio": 0.9167,
+    "traceability_score": 94.85,
+    "structure_score": 100.0,
+    "overall_status": "warning"
+  },
+  "planned_evidence_ids": [
+    "E0004",
+    "E0007",
+    "E0008",
+    "E0010",
+    "E0013",
+    "E0020",
+    "E0022",
+    "E0029",
+    "E0041",
+    "E0043",
+    "E0044",
+    "E0049",
+    "E0051",
+    "E0053",
+    "E0054",
+    "E0055",
+    "E0056"
+  ],
+  "used_valid_evidence_ids": [
+    "E0004",
+    "E0007",
+    "E0008",
+    "E0010",
+    "E0013",
+    "E0020",
+    "E0022",
+    "E0041",
+    "E0043",
+    "E0044",
+    "E0051",
+    "E0053",
+    "E0054",
+    "E0055"
+  ],
+  "unused_planned_evidence_ids": [
+    "E0029",
+    "E0049",
+    "E0056"
+  ],
+  "paragraph_checks": [
+    {
+      "paragraph_index": 1,
+      "is_heading": true,
+      "word_count": 2,
+      "text_preview": "# Cyclical Movement",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 2,
+      "is_heading": true,
+      "word_count": 3,
+      "text_preview": "## Overall Cyclical Picture",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 3,
+      "is_heading": false,
+      "word_count": 79,
+      "text_preview": "The Italian economy continues to exhibit a trajectory of moderate expansion. Based on the most recent quarterly national accounts, the acquired growth for 2026 is estimated at +0.3% [E0041]. This follows a period of mod…",
+      "evidence_ids": [
+        "E0041",
+        "E0022",
+        "E0004",
+        "E0008"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 4,
+      "is_heading": false,
+      "word_count": 47,
+      "text_preview": "From the supply side, recent cyclical increases in GDP have been primarily driven by the industrial sector, which recorded a growth of +0.8% [E0041]. In contrast, other sectors have shown more contained growth, with agr…",
+      "evidence_ids": [
+        "E0041",
+        "E0041"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 5,
+      "is_heading": false,
+      "word_count": 83,
+      "text_preview": "On the demand side, the composition of growth reveals a divergence between investment and consumption, with fixed gross investment showing greater vivacity compared to final consumption [E0041]. The external sector has …",
+      "evidence_ids": [
+        "E0041",
+        "E0041",
+        "E0041"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 6,
+      "is_heading": true,
+      "word_count": 5,
+      "text_preview": "## Domestic Demand, Consumption, and Investment",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 7,
+      "is_heading": false,
+      "word_count": 43,
+      "text_preview": "The dynamics of domestic demand present a mixed picture of resilience and attenuation. While consumption dynamics have benefited from income levels and the propensity to save [E0010], estimates suggest that the increase…",
+      "evidence_ids": [
+        "E0010",
+        "E0007"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 8,
+      "is_heading": false,
+      "word_count": 84,
+      "text_preview": "More recent data from the start of 2026 indicate a cyclical recovery in retail activity. In January 2026, retail sales increased on both a monthly and quarterly basis [E0044]. This positive trend was observed across bot…",
+      "evidence_ids": [
+        "E0044",
+        "E0044",
+        "E0044"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 9,
+      "is_heading": false,
+      "word_count": 32,
+      "text_preview": "Despite this recent uptick in retail sales, the broader demand environment is characterized by the aforementioned shift toward investment, with fixed gross investment currently exhibiting more strength than final consum…",
+      "evidence_ids": [
+        "E0041"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 10,
+      "is_heading": true,
+      "word_count": 4,
+      "text_preview": "## Production and Sectoral Activity",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 11,
+      "is_heading": false,
+      "word_count": 17,
+      "text_preview": "Sectoral activity is characterized by diverging signals between current production levels, credit trends, and forward-looking confidence indicators.",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 12,
+      "is_heading": true,
+      "word_count": 98,
+      "text_preview": "### Industrial Production and Manufacturing The industrial sector has provided the primary supply-side contribution to GDP growth [E0041]. However, short-term data show volatility. In January 2026, seasonally adjusted i…",
+      "evidence_ids": [
+        "E0041",
+        "E0055",
+        "E0043",
+        "E0055",
+        "E0043",
+        "E0055",
+        "E0043"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 13,
+      "is_heading": false,
+      "word_count": 58,
+      "text_preview": "Business confidence within the manufacturing sector reflects this complexity. As of March 2026, the confidence index for manufacturing rose slightly from 88.5 to 88.8 [E0054]. While entrepreneurs judge the level of orde…",
+      "evidence_ids": [
+        "E0054",
+        "E0054",
+        "E0054"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 14,
+      "is_heading": true,
+      "word_count": 53,
+      "text_preview": "### Construction and Services The construction and service sectors show more consistent signs of improvement. In March 2026, the confidence index for construction rose from 103.1 to 103.6, with all components of the ind…",
+      "evidence_ids": [
+        "E0054",
+        "E0054"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 15,
+      "is_heading": false,
+      "word_count": 57,
+      "text_preview": "These sentiment gains are mirrored in credit trends. The trend for loans has returned to positive territory for service firms, rising to 1.4% from -1.6% [E0020]. While loan trends for manufacturing and construction rema…",
+      "evidence_ids": [
+        "E0020",
+        "E0020"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 16,
+      "is_heading": true,
+      "word_count": 102,
+      "text_preview": "### Consumer Sentiment There is a notable tension between recent retail sales data and consumer sentiment. While January 2026 saw an increase in retail sales [E0044], the consumer confidence indicator fell from 97.4 to …",
+      "evidence_ids": [
+        "E0044",
+        "E0053",
+        "E0053",
+        "E0053"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 17,
+      "is_heading": true,
+      "word_count": 4,
+      "text_preview": "## External Context and Risks",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 18,
+      "is_heading": false,
+      "word_count": 29,
+      "text_preview": "The external environment presents significant headwinds for the Italian economy. Net foreign demand has contributed negatively to GDP, driven by a combination of falling exports and rising imports [E0041].",
+      "evidence_ids": [
+        "E0041"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 19,
+      "is_heading": false,
+      "word_count": 39,
+      "text_preview": "A primary risk to the near-term outlook is the potential impact of trade policy. It is estimated that tariffs will subtract approximately 0.5 percentage points from overall GDP growth over the three-year period from 202…",
+      "evidence_ids": [
+        "E0013"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 20,
+      "is_heading": false,
+      "word_count": 50,
+      "text_preview": "To monitor these developments and the broader risks to price stability and economic growth, the Eurosystem and ECB staff produce macroeconomic projections [E0051]. These projections cover the outlook for the euro area a…",
+      "evidence_ids": [
+        "E0051",
+        "E0051"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    }
+  ]
+}

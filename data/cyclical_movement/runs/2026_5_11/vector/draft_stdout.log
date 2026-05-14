@@ -1,0 +1,6 @@
+Calling model llama3.1:latest for retrieval_mode=vector
+Wrote draft to data/cyclical_movement/runs/2026_5_11/vector/draft_section.md
+Draft words: 501
+WARNING: Draft is below target word budget: 501 < 1800
+Prompt written to data/cyclical_movement/runs/2026_5_11/vector/draft_prompt.md
+Manifest written to data/cyclical_movement/runs/2026_5_11/vector/draft_manifest.json

@@ -1,0 +1,428 @@
+{
+  "summary": {
+    "chapter_id": "cyclical_movement",
+    "retrieval_mode": "hybrid",
+    "draft_path": "data/cyclical_movement/runs/2026_5_11/hybrid/draft_section.md",
+    "evidence_path": "data/cyclical_movement/runs/2026_5_11/hybrid/normalized_evidence.json",
+    "plan_path": "data/cyclical_movement/runs/2026_5_11/hybrid/section_plan.json",
+    "semantic_json_path": "data/cyclical_movement/runs/2026_5_11/hybrid/semantic_verification.json",
+    "draft_word_count": 861,
+    "evidence_item_count": 57,
+    "faithfulness_available": true,
+    "strict_rag_faithfulness_score": 83.33,
+    "strict_supported_paragraphs": 9,
+    "strict_partially_supported_paragraphs": 2,
+    "strict_unsupported_paragraphs": 0,
+    "strict_not_checkable_paragraphs": 1,
+    "unsupported_claim_count": 2,
+    "not_checkable_claim_count": 3,
+    "planned_evidence_count": 17,
+    "used_evidence_count": 14,
+    "planned_context_recall": 0.8235,
+    "available_context_recall": 0.2456,
+    "unused_planned_evidence_ids": [
+      "E0029",
+      "E0049",
+      "E0056"
+    ],
+    "planned_block_count": 5,
+    "used_block_count": 4,
+    "planned_blocks": [
+      "domestic_demand",
+      "external_context",
+      "overview",
+      "production_and_sectors",
+      "risks_and_outlook"
+    ],
+    "used_blocks": [
+      "domestic_demand",
+      "overview",
+      "production_and_sectors",
+      "risks_and_outlook"
+    ],
+    "missing_blocks": [
+      "external_context"
+    ],
+    "block_coverage_score": 80.0,
+    "keyword_count": 11,
+    "keyword_hits": [
+      "GDP",
+      "growth",
+      "consumption",
+      "investment",
+      "industrial-production",
+      "exports",
+      "imports",
+      "confidence",
+      "demand",
+      "services"
+    ],
+    "keyword_coverage_score": 90.91,
+    "answer_relevance_score": 83.27,
+    "cited_paragraph_count": 11,
+    "total_cited_links": 24,
+    "bm25_cited_link_precision_at_5": 0.375,
+    "mean_best_cited_bm25_rank": 26.82,
+    "mean_best_cited_bm25_score": 25.2644,
+    "bm25_alignment_at_1": 0.1818,
+    "bm25_alignment_at_3": 0.2727,
+    "bm25_alignment_at_5": 0.3636,
+    "overall_retrieval_quality_score": 68.35
+  },
+  "paragraph_bm25_details": [
+    {
+      "paragraph_index": 3,
+      "evidence_ids": [
+        "E0041",
+        "E0022",
+        "E0004",
+        "E0008"
+      ],
+      "best_cited_rank": 6,
+      "best_cited_score": 16.541,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 78.6646
+        },
+        {
+          "evidence_id": "E0047",
+          "score": 34.6339
+        },
+        {
+          "evidence_id": "E0051",
+          "score": 26.0453
+        },
+        {
+          "evidence_id": "E0003",
+          "score": 18.7645
+        },
+        {
+          "evidence_id": "E0001",
+          "score": 17.5485
+        }
+      ],
+      "preview": "The Italian economy continues to exhibit a trajectory of moderate expansion. Based on the most recent quarterly national accounts, the acquired growth for 2026 is estimated at +0.3% . This follows a period of moderate e…"
+    },
+    {
+      "paragraph_index": 4,
+      "evidence_ids": [
+        "E0041",
+        "E0041"
+      ],
+      "best_cited_rank": 54,
+      "best_cited_score": 0.4867,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 36.4302
+        },
+        {
+          "evidence_id": "E0045",
+          "score": 16.0062
+        },
+        {
+          "evidence_id": "E0051",
+          "score": 14.9036
+        },
+        {
+          "evidence_id": "E0056",
+          "score": 11.6217
+        },
+        {
+          "evidence_id": "E0055",
+          "score": 11.2111
+        }
+      ],
+      "preview": "From the supply side, recent cyclical increases in GDP have been primarily driven by the industrial sector, which recorded a growth of +0.8% . In contrast, other sectors have shown more contained growth, with agricultur…"
+    },
+    {
+      "paragraph_index": 5,
+      "evidence_ids": [
+        "E0041",
+        "E0041",
+        "E0041"
+      ],
+      "best_cited_rank": 55,
+      "best_cited_score": 0.4867,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 120.2926
+        },
+        {
+          "evidence_id": "E0051",
+          "score": 21.7552
+        },
+        {
+          "evidence_id": "E0044",
+          "score": 18.7842
+        },
+        {
+          "evidence_id": "E0052",
+          "score": 16.2839
+        },
+        {
+          "evidence_id": "E0045",
+          "score": 11.1585
+        }
+      ],
+      "preview": "On the demand side, the composition of growth reveals a divergence between investment and consumption, with fixed gross investment showing greater vivacity compared to final consumption . The external sector has acted a…"
+    },
+    {
+      "paragraph_index": 7,
+      "evidence_ids": [
+        "E0010",
+        "E0007"
+      ],
+      "best_cited_rank": 5,
+      "best_cited_score": 8.7852,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 35.7785
+        },
+        {
+          "evidence_id": "E0052",
+          "score": 12.9021
+        },
+        {
+          "evidence_id": "E0044",
+          "score": 11.9722
+        },
+        {
+          "evidence_id": "E0009",
+          "score": 9.8857
+        },
+        {
+          "evidence_id": "E0007",
+          "score": 8.7852
+        }
+      ],
+      "preview": "The dynamics of domestic demand present a mixed picture of resilience and attenuation. While consumption dynamics have benefited from income levels and the propensity to save , estimates suggest that the increase in hou…"
+    },
+    {
+      "paragraph_index": 8,
+      "evidence_ids": [
+        "E0044",
+        "E0044",
+        "E0044"
+      ],
+      "best_cited_rank": 1,
+      "best_cited_score": 51.9168,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0044",
+          "score": 51.9168
+        },
+        {
+          "evidence_id": "E0050",
+          "score": 50.276
+        },
+        {
+          "evidence_id": "E0049",
+          "score": 20.4512
+        },
+        {
+          "evidence_id": "E0052",
+          "score": 20.1078
+        },
+        {
+          "evidence_id": "E0045",
+          "score": 18.9021
+        }
+      ],
+      "preview": "More recent data from the start of 2026 indicate a cyclical recovery in retail activity. In January 2026, retail sales increased on both a monthly and quarterly basis . This positive trend was observed across both merch…"
+    },
+    {
+      "paragraph_index": 9,
+      "evidence_ids": [
+        "E0041"
+      ],
+      "best_cited_rank": 51,
+      "best_cited_score": 0.2434,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 42.7201
+        },
+        {
+          "evidence_id": "E0044",
+          "score": 19.4775
+        },
+        {
+          "evidence_id": "E0047",
+          "score": 10.3744
+        },
+        {
+          "evidence_id": "E0052",
+          "score": 9.5028
+        },
+        {
+          "evidence_id": "E0043",
+          "score": 4.9729
+        }
+      ],
+      "preview": "Despite this recent uptick in retail sales, the broader demand environment is characterized by the aforementioned shift toward investment, with fixed gross investment currently exhibiting more strength than final consum…"
+    },
+    {
+      "paragraph_index": 13,
+      "evidence_ids": [
+        "E0054",
+        "E0054",
+        "E0054"
+      ],
+      "best_cited_rank": 2,
+      "best_cited_score": 25.0799,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 40.1051
+        },
+        {
+          "evidence_id": "E0054",
+          "score": 25.0799
+        },
+        {
+          "evidence_id": "E0051",
+          "score": 21.8994
+        },
+        {
+          "evidence_id": "E0047",
+          "score": 21.6988
+        },
+        {
+          "evidence_id": "E0053",
+          "score": 20.8768
+        }
+      ],
+      "preview": "Business confidence within the manufacturing sector reflects this complexity. As of March 2026, the confidence index for manufacturing rose slightly from 88.5 to 88.8 . While entrepreneurs judge the level of orders to b…"
+    },
+    {
+      "paragraph_index": 15,
+      "evidence_ids": [
+        "E0020",
+        "E0020"
+      ],
+      "best_cited_rank": 47,
+      "best_cited_score": 0.3292,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 30.7858
+        },
+        {
+          "evidence_id": "E0051",
+          "score": 26.6161
+        },
+        {
+          "evidence_id": "E0047",
+          "score": 17.9424
+        },
+        {
+          "evidence_id": "E0048",
+          "score": 13.5372
+        },
+        {
+          "evidence_id": "E0049",
+          "score": 13.5372
+        }
+      ],
+      "preview": "These sentiment gains are mirrored in credit trends. The trend for loans has returned to positive territory for service firms, rising to 1.4% from -1.6% . While loan trends for manufacturing and construction remain nega…"
+    },
+    {
+      "paragraph_index": 18,
+      "evidence_ids": [
+        "E0041"
+      ],
+      "best_cited_rank": 51,
+      "best_cited_score": 0.0,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 49.3937
+        },
+        {
+          "evidence_id": "E0047",
+          "score": 14.2835
+        },
+        {
+          "evidence_id": "E0051",
+          "score": 10.8721
+        },
+        {
+          "evidence_id": "E0042",
+          "score": 5.805
+        },
+        {
+          "evidence_id": "E0009",
+          "score": 5.5842
+        }
+      ],
+      "preview": "The external environment presents significant headwinds for the Italian economy. Net foreign demand has contributed negatively to GDP, driven by a combination of falling exports and rising imports ."
+    },
+    {
+      "paragraph_index": 19,
+      "evidence_ids": [
+        "E0013"
+      ],
+      "best_cited_rank": 22,
+      "best_cited_score": 2.6473,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0050",
+          "score": 46.4952
+        },
+        {
+          "evidence_id": "E0051",
+          "score": 23.8543
+        },
+        {
+          "evidence_id": "E0047",
+          "score": 19.952
+        },
+        {
+          "evidence_id": "E0049",
+          "score": 13.5449
+        },
+        {
+          "evidence_id": "E0042",
+          "score": 10.3132
+        }
+      ],
+      "preview": "A primary risk to the near-term outlook is the potential impact of trade policy. It is estimated that tariffs will subtract approximately 0.5 percentage points from overall GDP growth over the three-year period from 202…"
+    },
+    {
+      "paragraph_index": 20,
+      "evidence_ids": [
+        "E0051",
+        "E0051"
+      ],
+      "best_cited_rank": 1,
+      "best_cited_score": 171.392,
+      "top_bm25_matches": [
+        {
+          "evidence_id": "E0051",
+          "score": 171.392
+        },
+        {
+          "evidence_id": "E0050",
+          "score": 48.9489
+        },
+        {
+          "evidence_id": "E0047",
+          "score": 26.9426
+        },
+        {
+          "evidence_id": "E0048",
+          "score": 21.0197
+        },
+        {
+          "evidence_id": "E0049",
+          "score": 21.0197
+        }
+      ],
+      "preview": "To monitor these developments and the broader risks to price stability and economic growth, the Eurosystem and ECB staff produce macroeconomic projections . These projections cover the outlook for the euro area and the …"
+    }
+  ]
+}

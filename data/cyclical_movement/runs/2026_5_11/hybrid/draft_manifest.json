@@ -1,0 +1,41 @@
+{
+  "created_at_utc": "2026-05-13T07:54:24+00:00",
+  "started_at_utc": "2026-05-13T07:52:42+00:00",
+  "finished_at_utc": "2026-05-13T07:54:24+00:00",
+  "script": "draft_section.py",
+  "schema_version": "draft_run_v2",
+  "chapter_id": "cyclical_movement",
+  "retrieval_mode": "hybrid",
+  "quarter": "2026Q2",
+  "target_geography": "Italy",
+  "model": "gemma4:31b-it-q8_0",
+  "ollama_url": "http://localhost:11434/api/generate",
+  "parameters": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "repeat_penalty": 1.05,
+    "num_ctx": null
+  },
+  "target_words": {
+    "min": 1800,
+    "max": 2400
+  },
+  "inputs": {
+    "evidence": "data/cyclical_movement/runs/2026_5_11/hybrid/normalized_evidence.json",
+    "evidence_sha256": "52df00c8df723749bc44351091db9c187c371565e75a0b1e2afeaebcc7b7b117",
+    "plan": "data/cyclical_movement/runs/2026_5_11/hybrid/section_plan.json",
+    "plan_sha256": "2079d1ce10ecbcbe31497915eef7b394be40ce3018c2e1f80a18941fbe35a520"
+  },
+  "outputs": {
+    "draft": "data/cyclical_movement/runs/2026_5_11/hybrid/draft_section.md",
+    "prompt": "data/cyclical_movement/runs/2026_5_11/hybrid/draft_prompt.md",
+    "manifest": "data/cyclical_movement/runs/2026_5_11/hybrid/draft_manifest.json"
+  },
+  "counts": {
+    "prompt_chars": 16811,
+    "draft_chars": 5898,
+    "draft_words": 897,
+    "selected_evidence_items": 17,
+    "available_evidence_items": 56
+  }
+}

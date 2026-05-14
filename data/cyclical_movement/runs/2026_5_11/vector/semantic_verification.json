@@ -1,0 +1,451 @@
+{
+  "summary": {
+    "chapter_id": "cyclical_movement",
+    "retrieval_mode": "vector",
+    "draft_path": "data/cyclical_movement/runs/2026_5_11/vector/draft_section.md",
+    "evidence_path": "data/cyclical_movement/runs/2026_5_11/vector/normalized_evidence.json",
+    "paragraph_count": 19,
+    "non_heading_paragraph_count": 18,
+    "strict_supported_paragraphs": 2,
+    "strict_partially_supported_paragraphs": 1,
+    "strict_unsupported_paragraphs": 5,
+    "strict_not_checkable_paragraphs": 10,
+    "strict_counts": {
+      "not_checkable": 10,
+      "unsupported": 5,
+      "supported": 2,
+      "partially_supported": 1
+    },
+    "semantic_support_score": 13.89,
+    "strict_rag_faithfulness_score": 13.89,
+    "unsupported_claim_count": 17,
+    "not_checkable_claim_count": 10,
+    "medium_severity_paragraphs": 11,
+    "high_severity_paragraphs": 5,
+    "overall_semantic_status": "fail"
+  },
+  "rows": [
+    {
+      "paragraph_index": 1,
+      "is_heading": false,
+      "word_count": 5,
+      "evidence_ids": [],
+      "paragraph_preview": "**Cyclical Movement in Italy: 2026Q2** =====================================",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "**Cyclical Movement in Italy: 2026Q2**\n====================================="
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 2,
+      "is_heading": false,
+      "word_count": 3,
+      "evidence_ids": [],
+      "paragraph_preview": "**Overall Cyclical Picture** -----------------------------",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "**Overall Cyclical Picture**\n-----------------------------"
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 3,
+      "is_heading": false,
+      "word_count": 63,
+      "evidence_ids": [],
+      "paragraph_preview": "The cyclical movement in Italy during 2026Q2 is characterized by a moderate growth rate, with the economy expanding by 0.3% compared to the same period last year. This growth is mainly driven by the industrial sector, which has seen a sign…",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "The cyclical movement in Italy during 2026Q2 is characterized by a moderate growth rate, with the economy expanding by 0.3% compared to the same period last year. This growth is mainly driven by the industrial sector, which has seen a significant increase of 0.8%. The agricultural and services sectors have also experienced growth, albeit at a slower pace of 0.2% and 0.1%, respectively."
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 4,
+      "is_heading": false,
+      "word_count": 48,
+      "evidence_ids": [
+        "E0001"
+      ],
+      "paragraph_preview": "According to the ISTAT quarterly national accounts commentary , the increase in industrial production is mainly due to the positive dynamics of the manufacturing sector. On the other hand, the contribution of domestic demand is still negat…",
+      "strict_verdict": "unsupported",
+      "strict_score": 0.0,
+      "severity": "high",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [
+        "the increase in industrial production is mainly due to the positive dynamics of the manufacturing sector",
+        "the contribution of domestic demand is still negative",
+        "a decline in consumption",
+        "a slight increase in investment"
+      ],
+      "not_checkable_claims": [],
+      "evidence_gaps": [
+        "The evidence attributes the increase in GDP (Pil) to the industrial sector, not the increase in industrial production to the manufacturing sector.",
+        "The evidence states that net foreign demand (domanda estera netta) is negative, whereas the paragraph claims domestic demand is negative.",
+        "The evidence states that investment spending was more 'lively' (maggiore vivacità) than final consumption, but it does not explicitly state that consumption declined or that investment had a 'slight increase'."
+      ],
+      "reasoning": "The paragraph contains significant factual errors and unsupported inferences. Most critically, it misattributes the negative contribution of 'net foreign demand' to 'domestic demand'. Additionally, it claims the increase in industrial production is due to the manufacturing sector, while the evidence only links the industrial sector to the increase in GDP. Finally, the claims regarding the decline in consumption and the slight increase in investment are not explicitly stated; the evidence only provides a relative comparison of 'liveliness' between the two."
+    },
+    {
+      "paragraph_index": 5,
+      "is_heading": false,
+      "word_count": 49,
+      "evidence_ids": [
+        "E0010"
+      ],
+      "paragraph_preview": "The institutional forecast for Italy's general growth outlook suggests that private consumption will pick up on the back of rising real disposable incomes, while investment will continue to grow, mainly thanks to construction activity. How…",
+      "strict_verdict": "supported",
+      "strict_score": 100.0,
+      "severity": "none",
+      "supported_claims": [
+        "private consumption will pick up on the back of rising real disposable incomes",
+        "investment will continue to grow, mainly thanks to construction activity",
+        "net external trade is still forecast to slightly weigh on GDP growth"
+      ],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [],
+      "evidence_gaps": [],
+      "reasoning": "All substantive claims in the paragraph are directly supported by the provided evidence E0010. Specifically, the evidence confirms that private consumption is expected to pick up due to rising real disposable incomes, investment is set to continue growing mainly thanks to construction activity, and net external trade is forecast to slightly weigh on GDP growth."
+    },
+    {
+      "paragraph_index": 6,
+      "is_heading": false,
+      "word_count": 5,
+      "evidence_ids": [],
+      "paragraph_preview": "**Domestic Demand, Consumption and Investment** ---------------------------------------------",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "**Domestic Demand, Consumption and Investment**\n---------------------------------------------"
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 7,
+      "is_heading": false,
+      "word_count": 38,
+      "evidence_ids": [
+        "E0004"
+      ],
+      "paragraph_preview": "Household consumption and investment are key drivers of domestic demand in Italy. According to the ISTAT retail sales release , retail sales have increased in 2026Q2, with a positive trend observed in both the food and non-food sectors.",
+      "strict_verdict": "partially_supported",
+      "strict_score": 40.0,
+      "severity": "medium",
+      "supported_claims": [
+        "a positive trend observed in both the food and non-food sectors"
+      ],
+      "partially_supported_claims": [],
+      "unsupported_claims": [
+        "Household consumption and investment are key drivers of domestic demand in Italy.",
+        "According to the ISTAT retail sales release, retail sales have increased in 2026Q2"
+      ],
+      "not_checkable_claims": [],
+      "evidence_gaps": [
+        "Confirmation that household consumption and investment are key drivers of domestic demand in Italy",
+        "Attribution to the ISTAT retail sales release",
+        "Confirmation of retail sales increase specifically in 2026Q2 (evidence states 2026 'opens' with an increase, which refers to the start of the year/Q1)"
+      ],
+      "reasoning": "The claim that household consumption and investment are key drivers of domestic demand is not mentioned in the provided evidence. The attribution to ISTAT is not present in the evidence. There is a temporal discrepancy: the evidence states that 2026 'opens' (si apre) with an increase, whereas the paragraph specifies 2026Q2. Only the claim regarding the positive trend in both food and non-food sectors is directly supported."
+    },
+    {
+      "paragraph_index": 8,
+      "is_heading": false,
+      "word_count": 51,
+      "evidence_ids": [
+        "E0013",
+        "E0014"
+      ],
+      "paragraph_preview": "However, consumer confidence has declined in March 2026, with all components of the index showing a negative trend . This decline is mainly due to a worsening of opinions on the economic situation in Italy. On the other hand, business conf…",
+      "strict_verdict": "supported",
+      "strict_score": 100.0,
+      "severity": "none",
+      "supported_claims": [
+        "consumer confidence has declined in March 2026",
+        "all components of the index showing a negative trend",
+        "This decline is mainly due to a worsening of opinions on the economic situation in Italy",
+        "business confidence has increased in all sectors except for retail trade"
+      ],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [],
+      "evidence_gaps": [],
+      "reasoning": "All claims are directly supported by E0013. The evidence explicitly states that consumer confidence fell in March 2026, that all listed components (economic, future, personal, and current climate) decreased, that the worsening was especially pronounced regarding the economic situation of the country (Italy), and that business confidence increased in all sectors except retail trade."
+    },
+    {
+      "paragraph_index": 9,
+      "is_heading": false,
+      "word_count": 4,
+      "evidence_ids": [],
+      "paragraph_preview": "**Production and Sectoral Activity** -----------------------------------",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "**Production and Sectoral Activity**\n-----------------------------------"
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 10,
+      "is_heading": false,
+      "word_count": 39,
+      "evidence_ids": [
+        "E0005"
+      ],
+      "paragraph_preview": "Industrial production has decreased in January 2026, with a decline observed in all sectors except for energy . However, the trend is positive in the medium term, with a slight increase in production observed in the last three months.",
+      "strict_verdict": "unsupported",
+      "strict_score": 0.0,
+      "severity": "high",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [
+        "Industrial production has decreased in January 2026",
+        "a decline observed in all sectors except for energy",
+        "the trend is positive in the medium term",
+        "a slight increase in production observed in the last three months"
+      ],
+      "not_checkable_claims": [],
+      "evidence_gaps": [
+        "The evidence discusses business confidence indicators for March 2026, not industrial production levels for January 2026.",
+        "The evidence does not mention the energy sector or production declines across sectors.",
+        "The evidence does not provide data on medium-term production trends or the last three months of production."
+      ],
+      "reasoning": "The cited evidence (E0005) is entirely irrelevant to the claims made in the paragraph. The evidence discusses business confidence in March 2026, while the paragraph makes specific claims about industrial production in January 2026, sector-specific performance (energy), and medium-term production trends. None of these claims are supported by the provided text."
+    },
+    {
+      "paragraph_index": 11,
+      "is_heading": false,
+      "word_count": 33,
+      "evidence_ids": [
+        "E0015"
+      ],
+      "paragraph_preview": "The ISTAT industrial production release also shows that the decline in production is mainly due to a decrease in manufacturing and construction. On the other hand, the services sector has experienced growth.",
+      "strict_verdict": "unsupported",
+      "strict_score": 0.0,
+      "severity": "high",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [
+        "The ISTAT industrial production release also shows that the decline in production is mainly due to a decrease in manufacturing and construction.",
+        "On the other hand, the services sector has experienced growth."
+      ],
+      "not_checkable_claims": [],
+      "evidence_gaps": [
+        "The provided evidence does not mention 'manufacturing' or 'construction' specifically, only 'main industry groups'.",
+        "The provided evidence does not mention the 'services sector'; it explicitly states that energy is the only sector that increased ('unico comparto in aumento')."
+      ],
+      "reasoning": "The paragraph makes two specific claims that are not supported by the evidence. First, it attributes the decline to manufacturing and construction, but the evidence only mentions a general decline across main industry groups (excluding energy). Second, it claims the services sector grew, whereas the evidence explicitly states that energy was the only sector that increased."
+    },
+    {
+      "paragraph_index": 12,
+      "is_heading": false,
+      "word_count": 5,
+      "evidence_ids": [],
+      "paragraph_preview": "**External Context and Trade Links** -----------------------------------",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "**External Context and Trade Links**\n-----------------------------------"
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 13,
+      "is_heading": false,
+      "word_count": 32,
+      "evidence_ids": [
+        "E0009"
+      ],
+      "paragraph_preview": "The euro-area retail trade context is characterized by a slight increase in retail sales in 2026Q2 . However, the trend is still negative, with a decline observed in the last three months.",
+      "strict_verdict": "unsupported",
+      "strict_score": 0.0,
+      "severity": "high",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [
+        "The euro-area retail trade context is characterized by a slight increase in retail sales in 2026Q2",
+        "the trend is still negative, with a decline observed in the last three months"
+      ],
+      "not_checkable_claims": [],
+      "evidence_gaps": [
+        "The provided evidence contains no data on retail sales, no mention of 2026Q2, and no information regarding trends or declines in the last three months."
+      ],
+      "reasoning": "The cited evidence (E0009) is a generic website snippet regarding subscriptions to Eurostat releases and contains no substantive economic data to support any of the claims made in the paragraph."
+    },
+    {
+      "paragraph_index": 14,
+      "is_heading": false,
+      "word_count": 4,
+      "evidence_ids": [],
+      "paragraph_preview": "**Risks and Near-term Outlook** ------------------------------",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "**Risks and Near-term Outlook**\n------------------------------"
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 15,
+      "is_heading": false,
+      "word_count": 44,
+      "evidence_ids": [
+        "E0011"
+      ],
+      "paragraph_preview": "The ECB macroeconomic projections suggest that the euro-area economy will experience a moderate growth rate in 2026, with a slight increase in inflation. However, there are risks to this outlook, including a potential decline in global tra…",
+      "strict_verdict": "unsupported",
+      "strict_score": 0.0,
+      "severity": "high",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [
+        "The ECB macroeconomic projections suggest that the euro-area economy will experience a moderate growth rate in 2026",
+        "with a slight increase in inflation",
+        "there are risks to this outlook, including a potential decline in global trade and a slowdown in economic growth"
+      ],
+      "not_checkable_claims": [],
+      "evidence_gaps": [
+        "Specific growth forecasts for the year 2026",
+        "Specific inflation forecasts",
+        "Specific risks to the outlook such as global trade decline or economic growth slowdown"
+      ],
+      "reasoning": "The cited evidence (E0011) provides a general definition of macroeconomic projections and states that the ECB produces them. However, it contains no specific forecasts for 2026, no mention of inflation trends, and no specific list of risks. The paragraph makes specific factual claims about the economy's future state that are entirely absent from the provided evidence."
+    },
+    {
+      "paragraph_index": 16,
+      "is_heading": false,
+      "word_count": 48,
+      "evidence_ids": [],
+      "paragraph_preview": "In conclusion, the cyclical movement in Italy during 2026Q2 is characterized by a moderate growth rate, driven mainly by the industrial sector. However, domestic demand is still negative, and there are risks to the outlook, including a pot…",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "In conclusion, the cyclical movement in Italy during 2026Q2 is characterized by a moderate growth rate, driven mainly by the industrial sector. However, domestic demand is still negative, and there are risks to the outlook, including a potential decline in global trade and a slowdown in economic growth."
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 17,
+      "is_heading": false,
+      "word_count": 1,
+      "evidence_ids": [],
+      "paragraph_preview": "**Evidence** ------------",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "**Evidence**\n------------"
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    },
+    {
+      "paragraph_index": 18,
+      "is_heading": true,
+      "word_count": 5,
+      "evidence_ids": [
+        "E0001",
+        "E0010",
+        "E0017",
+        "E0002",
+        "E0007"
+      ],
+      "paragraph_preview": "",
+      "strict_verdict": "supported",
+      "strict_score": 100.0,
+      "severity": "none",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [],
+      "evidence_gaps": [],
+      "reasoning": "Heading; semantic support check not required."
+    },
+    {
+      "paragraph_index": 19,
+      "is_heading": false,
+      "word_count": 16,
+      "evidence_ids": [],
+      "paragraph_preview": "Note: The evidence IDs used in this chapter are marked at the end of each paragraph.",
+      "strict_verdict": "not_checkable",
+      "strict_score": 0.0,
+      "severity": "medium",
+      "supported_claims": [],
+      "partially_supported_claims": [],
+      "unsupported_claims": [],
+      "not_checkable_claims": [
+        "Note: The evidence IDs used in this chapter are marked at the end of each paragraph."
+      ],
+      "evidence_gaps": [
+        "Paragraph has no cited evidence markers."
+      ],
+      "reasoning": "No evidence markers are present, so strict RAG faithfulness cannot be checked."
+    }
+  ]
+}

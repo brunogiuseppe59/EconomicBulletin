@@ -1,0 +1,221 @@
+{
+  "summary": {
+    "chapter_id": "cyclical_movement",
+    "retrieval_mode": "graph",
+    "draft_path": "data/cyclical_movement/graph/draft_section.md",
+    "evidence_path": "data/cyclical_movement/graph/normalized_evidence.json",
+    "plan_path": "data/cyclical_movement/graph/section_plan.json",
+    "draft_word_count": 385,
+    "paragraph_count": 14,
+    "non_heading_paragraph_count": 10,
+    "uncited_non_heading_paragraph_count": 3,
+    "available_evidence_items": 40,
+    "planned_evidence_items": 8,
+    "used_evidence_items": 8,
+    "marker_occurrences": 10,
+    "valid_marker_occurrences": 10,
+    "invalid_marker_occurrences": 0,
+    "invalid_evidence_ids": 0,
+    "evidence_ids_not_in_plan": 0,
+    "available_evidence_coverage_ratio": 0.2,
+    "planned_evidence_coverage_ratio": 1.0,
+    "paragraph_citation_coverage_ratio": 0.7,
+    "traceability_score": 91.0,
+    "structure_score": 100.0,
+    "overall_status": "warning"
+  },
+  "planned_evidence_ids": [
+    "E0004",
+    "E0007",
+    "E0008",
+    "E0010",
+    "E0013",
+    "E0020",
+    "E0022",
+    "E0029"
+  ],
+  "used_valid_evidence_ids": [
+    "E0004",
+    "E0007",
+    "E0008",
+    "E0010",
+    "E0013",
+    "E0020",
+    "E0022",
+    "E0029"
+  ],
+  "unused_planned_evidence_ids": [],
+  "paragraph_checks": [
+    {
+      "paragraph_index": 1,
+      "is_heading": true,
+      "word_count": 2,
+      "text_preview": "# Cyclical Movement",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 2,
+      "is_heading": true,
+      "word_count": 3,
+      "text_preview": "## Overall Cyclical Picture",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 3,
+      "is_heading": false,
+      "word_count": 70,
+      "text_preview": "The Italian economy has exhibited a pattern of moderate growth in recent periods. Specifically, during the first quarter of 2025, the Gross Domestic Product (GDP) of Italy continued to expand moderately [E0022]. This tr…",
+      "evidence_ids": [
+        "E0022",
+        "E0004",
+        "E0008"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 4,
+      "is_heading": false,
+      "word_count": 32,
+      "text_preview": "External demand has played a role in supporting this activity. Evidence indicates that the contribution of exports to the growth of the area's GDP remained positive through the second quarter [E0029].",
+      "evidence_ids": [
+        "E0029"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 5,
+      "is_heading": false,
+      "word_count": 45,
+      "text_preview": "However, the medium-term growth outlook is subject to specific headwinds. Estimates suggest that the introduction of tariffs will have a negative impact on overall GDP growth, with a projected reduction of approximately…",
+      "evidence_ids": [
+        "E0013"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 6,
+      "is_heading": false,
+      "word_count": 1,
+      "text_preview": "[transition]",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 7,
+      "is_heading": true,
+      "word_count": 5,
+      "text_preview": "## Domestic Demand, Consumption, and Investment",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 8,
+      "is_heading": false,
+      "word_count": 38,
+      "text_preview": "The dynamics of domestic demand, particularly regarding household consumption, have shown signs of shifting. While consumption dynamics have benefited from factors related to income and the propensity to save, the pace …",
+      "evidence_ids": [
+        "E0010"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 9,
+      "is_heading": false,
+      "word_count": 38,
+      "text_preview": "According to available estimates, the increase in household consumption observed during the autumn months appears to have attenuated toward the end of 2024 [E0007]. This suggests a moderation in the growth of private sp…",
+      "evidence_ids": [
+        "E0007"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 10,
+      "is_heading": false,
+      "word_count": 1,
+      "text_preview": "[transition]",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 11,
+      "is_heading": true,
+      "word_count": 4,
+      "text_preview": "## Production and Sectoral Activity",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "heading",
+      "notes": "Markdown heading; citation not required."
+    },
+    {
+      "paragraph_index": 12,
+      "is_heading": false,
+      "word_count": 34,
+      "text_preview": "Sectoral activity, as reflected through credit trends, shows diverging trajectories across different industries. There has been a notable shift in the trend of loans to firms, which serves as an indicator of sectoral dy…",
+      "evidence_ids": [],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "warning",
+      "notes": "Non-heading paragraph has no evidence marker."
+    },
+    {
+      "paragraph_index": 13,
+      "is_heading": false,
+      "word_count": 37,
+      "text_preview": "In the services sector, the trend for loans has returned to positive territory, reaching 1.4 percent, compared to a previous decline of -1.6 percent [E0020]. This indicates a recovery in credit dynamics for service-prov…",
+      "evidence_ids": [
+        "E0020"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    },
+    {
+      "paragraph_index": 14,
+      "is_heading": false,
+      "word_count": 75,
+      "text_preview": "In contrast, the manufacturing and construction sectors continue to experience negative loan trends, although the intensity of these declines has diminished. For companies operating in manufacturing, the trend improved …",
+      "evidence_ids": [
+        "E0020",
+        "E0020"
+      ],
+      "invalid_evidence_ids": [],
+      "evidence_ids_not_in_plan": [],
+      "status": "pass",
+      "notes": "Paragraph has valid planned evidence markers."
+    }
+  ]
+}
